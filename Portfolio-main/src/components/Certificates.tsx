@@ -68,6 +68,14 @@ const categories: Category[] = [
     label: 'Events',
     color: 'var(--color-neon-green)',
     items: [
+      
+{
+  title: 'NULL Chennai Monthly Meet',
+  issuer: 'NULL Chennai Chapter, cybersecurity community meetup',
+  location: 'YuniQ, Chennai',
+  date: 'October 17, 2026',
+  image: '/certificates/null-chennai-monthly-meet.png'
+},
       {
         title: 'Playground of Hackers',
         issuer: "NOCTIVUS'26, Dept. of CSE (Cyber Security), Velammal Engineering College",
