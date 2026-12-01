@@ -16,18 +16,19 @@ const Projects = () => {
       color: 'var(--color-neon-pink)',
       link: 'https://github.com/dhinakaran-cys/ThreatLens'
     },
-    {
-      title: 'Password Strength Checker & Hashing System',
-      tech: 'Python, SHA-256 / bcrypt, Application Security',
-      date: 'Academic Project',
-      desc: [
-        'Created a password strength meter in Python that evaluates password quality in real time.',
-        'Implemented password hashing using SHA-256 and bcrypt to demonstrate secure credential storage.',
-        'Compared weak vs. strong password results and added security recommendations for users.'
-      ],
-      status: 'OPERATIONAL',
-      color: 'var(--color-neon-cyan)'
-    }
+  {
+  title: 'Firewall Simulator',
+  tech: 'Network Security, Packet Filtering, Firewall Rules',
+  date: 'Academic Project',
+  desc: [
+    'Simulates how a firewall inspects network traffic and decides whether to allow or block each packet.',
+    'Applies configurable rules (such as IP address, port and protocol) to demonstrate packet filtering in action.',
+    'Helps visualize how firewall policies protect a network from unauthorized access and malicious traffic.'
+  ],
+  status: 'OPERATIONAL',
+  color: 'var(--color-neon-cyan)',
+  link: 'https://github.com/dhinakaran-cys/firewall-simulator'
+}
   ];
 
   return (
